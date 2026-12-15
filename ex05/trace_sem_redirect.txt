@@ -1,0 +1,49 @@
+* Host google.com:80 was resolved.
+* IPv6: 2800:3f0:4001:808::200e
+* IPv4: 172.217.28.174
+*   Trying [2800:3f0:4001:808::200e]:80...
+* Immediate connect fail for 2800:3f0:4001:808::200e: A rede está fora de alcance
+*   Trying 172.217.28.174:80...
+* Established connection to google.com (172.217.28.174 port 80) from 192.168.244.129 port 44208 
+* using HTTP/1.x
+=> Send header, 74 bytes (0x4a)
+0000: GET / HTTP/1.1
+0010: Host: google.com
+0022: User-Agent: curl/8.18.0
+003b: Accept: */*
+0048: 
+* Request completely sent off
+<= Recv header, 32 bytes (0x20)
+0000: HTTP/1.1 301 Moved Permanently
+<= Recv header, 34 bytes (0x22)
+0000: Location: http://www.google.com/
+<= Recv header, 40 bytes (0x28)
+0000: Content-Type: text/html; charset=UTF-8
+<= Recv header, 245 bytes (0xf5)
+0000: Content-Security-Policy-Report-Only: object-src 'none';base-uri 
+0040: 'self';script-src 'nonce-1qhdWjO1kIMixXNV-yDb6w' 'strict-dynamic
+0080: ' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;rep
+00c0: ort-uri https://csp.withgoogle.com/csp/gws/other-hp
+<= Recv header, 37 bytes (0x25)
+0000: Date: Tue, 15 Dec 2026 01:44:16 GMT
+<= Recv header, 40 bytes (0x28)
+0000: Expires: Thu, 14 Jan 2027 01:44:16 GMT
+<= Recv header, 40 bytes (0x28)
+0000: Cache-Control: public, max-age=2592000
+<= Recv header, 13 bytes (0xd)
+0000: Server: gws
+<= Recv header, 21 bytes (0x15)
+0000: Content-Length: 219
+<= Recv header, 21 bytes (0x15)
+0000: X-XSS-Protection: 0
+<= Recv header, 29 bytes (0x1d)
+0000: X-Frame-Options: SAMEORIGIN
+<= Recv header, 2 bytes (0x2)
+0000: 
+<= Recv data, 219 bytes (0xdb)
+0000: <HTML><HEAD><meta http-equiv="content-type" content="text/html;c
+0040: harset=utf-8">.<TITLE>301 Moved</TITLE></HEAD><BODY>.<H1>301 Mov
+0080: ed</H1>.The document has moved.<A HREF="http://www.google.com/">
+00c0: here</A>.
+00cb: </BODY></HTML>
+* Connection #0 to host google.com:80 left intact
