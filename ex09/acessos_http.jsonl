@@ -1,0 +1,11 @@
+{"timestamp": "2026-12-14T23:18:57.586335", "ip": "127.0.0.1", "metodo": "GET", "endpoint": "/", "status": 200}
+{"timestamp": "2026-12-14T23:18:57.667146", "ip": "127.0.0.1", "metodo": "GET", "endpoint": "/status", "status": 200}
+{"timestamp": "2026-12-14T23:18:57.750596", "ip": "127.0.0.1", "metodo": "GET", "endpoint": "/status", "status": 200}
+{"timestamp": "2026-12-14T23:18:57.832600", "ip": "127.0.0.1", "metodo": "GET", "endpoint": "/status", "status": 200}
+{"timestamp": "2026-12-14T23:18:57.913143", "ip": "127.0.0.1", "metodo": "POST", "endpoint": "/dados", "status": 201}
+{"timestamp": "2026-12-14T23:18:57.993871", "ip": "127.0.0.1", "metodo": "POST", "endpoint": "/dados", "status": 400}
+{"timestamp": "2026-12-14T23:18:58.074511", "ip": "127.0.0.1", "metodo": "DELETE", "endpoint": "/status", "status": 405}
+{"timestamp": "2026-12-14T23:18:58.155097", "ip": "127.0.0.1", "metodo": "PUT", "endpoint": "/dados", "status": 405}
+{"timestamp": "2026-12-14T23:18:58.235610", "ip": "127.0.0.1", "metodo": "GET", "endpoint": "/admin", "status": 404}
+{"timestamp": "2026-12-14T23:18:58.316182", "ip": "127.0.0.1", "metodo": "GET", "endpoint": "/.env", "status": 404}
+{"timestamp": "2026-12-14T23:18:58.396855", "ip": "127.0.0.1", "metodo": "GET", "endpoint": "/wp-login.php", "status": 404}
